@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Media demo - One More Debug</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">One More Debug</a>
+    <nav id="site-nav" class="site-nav"></nav>
+  </header>
+
+  <main class="container">
+    <h1>Media demo</h1>
+    <p>Three ways to embed media. Copy any block into a page and change the file name or link.</p>
+
+    <h2>1. Image from the media folder</h2>
+    <figure>
+      <img src="../media/sample.svg" alt="Sample One More Debug banner" loading="lazy">
+      <figcaption>An image stored in <code>media/</code>.</figcaption>
+    </figure>
+
+    <h2>2. Local video from the media folder</h2>
+    <p>Put an MP4 file in <code>media/</code> (for example <code>media/demo.mp4</code>) and uncomment this block:</p>
+    <pre><code>&lt;figure&gt;
+  &lt;video controls preload="metadata"&gt;
+    &lt;source src="../media/demo.mp4" type="video/mp4"&gt;
+  &lt;/video&gt;
+  &lt;figcaption&gt;My local video&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+
+    <h2>3. Online video (YouTube or Vimeo)</h2>
+    <p>Open the video, click Share, then Embed, and copy the <code>src</code> link. Paste it below.</p>
+    <pre><code>&lt;div class="video"&gt;
+  &lt;iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+          title="My video" allowfullscreen loading="lazy"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</code></pre>
+
+    <p>Replace <code>VIDEO_ID</code> with the video's ID. Vimeo works the same way with <code>https://player.vimeo.com/video/VIDEO_ID</code>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> One More Debug</p>
+  </footer>
+
+  <script src="../assets/site.js"></script>
+</body>
+</html>
