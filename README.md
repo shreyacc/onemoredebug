@@ -56,7 +56,9 @@ index.html           Home page
 pages/               One HTML file per page
 assets/style.css     All styling, colours defined at the top
 assets/site.js       Menu list and the 1% meter
-assets/favicon.svg   Tab icon
+assets/favicon.svg   Tab icon (grid fill: graph-paper squares filling in)
+assets/favicon-32.png     PNG fallback for older browsers
+assets/apple-touch-icon.png  iOS home-screen icon
 media/               Images and videos
 .nojekyll            Serve the files as they are
 ```
