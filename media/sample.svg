@@ -1,5 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
-  <rect width="800" height="450" fill="#2b6cb0"/>
-  <text x="400" y="200" font-family="system-ui, sans-serif" font-size="56" font-weight="700" fill="#ffffff" text-anchor="middle">One More Debug</text>
-  <text x="400" y="260" font-family="system-ui, sans-serif" font-size="26" fill="#dbeafe" text-anchor="middle">Sample image embedded from the media folder</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <rect width="800" height="420" fill="#0D1320"/>
+  <g stroke="#1A2335" stroke-width="1">
+    <path d="M0 22h800M0 44h800M0 66h800M0 88h800M0 110h800M0 132h800M0 154h800M0 176h800M0 198h800M0 220h800M0 242h800M0 264h800M0 286h800M0 308h800M0 330h800M0 352h800M0 374h800M0 396h800"/>
+    <path d="M22 0v420M44 0v420M66 0v420M88 0v420M110 0v420M132 0v420M154 0v420M176 0v420M198 0v420M220 0v420M242 0v420M264 0v420M286 0v420M308 0v420M330 0v420M352 0v420M374 0v420M396 0v420M418 0v420M440 0v420M462 0v420M484 0v420M506 0v420M528 0v420M550 0v420M572 0v420M594 0v420M616 0v420M638 0v420M660 0v420M682 0v420M704 0v420M726 0v420M748 0v420M770 0v420M792 0v420"/>
+  </g>
+  <text x="66" y="180" font-family="IBM Plex Mono, monospace" font-size="20" fill="#FF8F7F">// 1% better every day</text>
+  <text x="66" y="248" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="54" font-weight="600" fill="#E8EDF5">One More Debug</text>
+  <g>
+    <rect x="66" y="300" width="14" height="30" fill="#7FB0F0"/>
+    <rect x="90" y="286" width="14" height="44" fill="#7FB0F0"/>
+    <rect x="114" y="268" width="14" height="62" fill="#7FB0F0"/>
+    <rect x="138" y="246" width="14" height="84" fill="#FF8F7F"/>
+  </g>
 </svg>

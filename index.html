@@ -1,43 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>One More Debug</title>
-  <meta name="description" content="One More Debug - notes, guides and debugging stories.">
-  <link rel="stylesheet" href="assets/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One More Debug</title>
+<meta name="description" content="Notes from the bug hunt. Getting 1% better every day.">
+<meta name="theme-color" content="#0D1320">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="index.html">One More Debug</a>
-    <nav id="site-nav" class="site-nav"></nav>
-  </header>
+<header class="site-header">
+  <a class="brand" href="index.html">one<span class="dot">&middot;</span>more<span class="dot">&middot;</span>debug</a>
+  <nav id="site-nav" class="site-nav"></nav>
+</header>
 
-  <main class="container">
-    <section class="hero">
-      <h1>One More Debug</h1>
-      <p>Notes, guides and stories from the bug hunt. One more debug, and then we ship.</p>
-    </section>
+<main class="container">
+  <section class="hero">
+    <p class="eyebrow">// 1% better every day</p>
+    <h1>One More Debug</h1>
+    <p>A working notebook of bugs, fixes and what they taught me. Small gains, stacked, until they compound into something.</p>
+    <div class="meter">
+      <span id="meter-day">day 0 / 365</span>
+      <span class="meter-track"><span class="meter-fill" id="meter-fill"></span></span>
+      <span class="meter-value" id="meter-value">0%</span>
+    </div>
+  </section>
 
-    <section>
-      <h2>Pages</h2>
-      <div class="cards">
-        <a class="card" href="pages/about.html">
-          <h3>About</h3>
-          <p>What this site is and who it is for.</p>
-        </a>
-        <a class="card" href="pages/media-demo.html">
-          <h3>Media demo</h3>
-          <p>Examples of embedded images, local videos and online videos.</p>
-        </a>
-      </div>
-    </section>
-  </main>
+  <h2>Pages</h2>
+  <div class="cards">
+    <a class="card" href="pages/about.html">
+      <span class="num">01</span>
+      <h3>About</h3>
+      <p>What this notebook is and who it is for.</p>
+    </a>
+    <a class="card" href="pages/media-demo.html">
+      <span class="num">02</span>
+      <h3>Media</h3>
+      <p>How to embed images, local video and YouTube.</p>
+    </a>
+  </div>
 
-  <footer class="site-footer">
-    <p>&copy; <span id="year"></span> One More Debug</p>
-  </footer>
+  <h2>Latest entries</h2>
+  <p>Nothing logged yet. Copy <code>pages/about.html</code> to start an entry, then add it to the <code>PAGES</code> list in <code>assets/site.js</code>.</p>
+</main>
 
-  <script src="assets/site.js"></script>
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> One More Debug</p>
+  <p>built in the open</p>
+</footer>
+
+<script src="assets/site.js"></script>
 </body>
 </html>
